@@ -1,0 +1,6 @@
+{
+  "name": "Shia Quiz",
+  "description": "A comprehensive Shia Quiz App to add custom questions, test knowledge across course categories, track personal scores, and manage user profiles in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
